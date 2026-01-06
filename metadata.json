@@ -1,0 +1,5 @@
+{
+  "name": "HydroTwin",
+  "description": "A playful hydration tracker visualizing your daily 2L goal as two filling bottles.",
+  "requestFramePermissions": []
+}
